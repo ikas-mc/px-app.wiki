@@ -1,5 +1,5 @@
-
-
+# App-ops
+App-ops are used for two purposes: Access control and tracking
 
 # app-op mode
 ```
