@@ -49,7 +49,7 @@ If the uid mode has been set, then the package mode will not be checked
 * 会自动重置op状态,如package mode
 
 ### 系统AppOps管理
-* 系统检查op状态时,先检查uid mode,如果uid mode已经设置就不再继续检查package mode
+* 系统内置的组件对op的修改采用uid mode,所以外部App对op修改也需要采用uid mode,否则会有冲突
 
 
 [29 AppOpsService.java ](https://github.com/ikas-mc/platform_frameworks_base/blob/android10-release/services/core/java/com/android/server/appop/AppOpsService.java)
